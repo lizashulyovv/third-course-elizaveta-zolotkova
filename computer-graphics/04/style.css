@@ -1,1 +1,11 @@
+body {
+    margin: 20px;
+}
 
+label {
+    display: block;
+}
+
+input {
+    display: block;
+}
