@@ -1,0 +1,108 @@
+body {
+    margin: 15px;
+    background: white;
+    color: black;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+h3 {
+    font-size: 16px;
+}
+
+main {
+    max-width: 1000px;
+}
+
+canvas {
+    display: block;
+    border: 1px solid black;
+    max-width: 100%;
+}
+
+.legend {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.legend span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.legend i {
+    width: 12px;
+    height: 12px;
+    display: inline-block;
+}
+
+.original-color {
+    background: blue;
+}
+
+.transformed-color {
+    background: orange;
+}
+
+.center-color {
+    background: green;
+}
+
+.controls {
+    display: block;
+    margin-bottom: 20px;
+}
+
+.control-group {
+    margin-bottom: 15px;
+}
+
+.control-group label {
+    display: inline-block;
+    margin-right: 15px;
+    margin-bottom: 5px;
+}
+
+input[type="number"] {
+    width: 70px;
+}
+
+.radio-label {
+    display: block !important;
+}
+
+button {
+    margin-right: 5px;
+    padding: 5px 10px;
+}
+
+table {
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th,
+td {
+    border: 1px solid black;
+    padding: 5px 10px;
+}
+
+.matrix {
+    display: grid;
+    grid-template-columns: repeat(3, 60px);
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+.matrix span {
+    text-align: center;
+}
