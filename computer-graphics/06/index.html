@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Алгоритм Сазерленда–Ходжмана</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Отсечение многоугольников</h1>
+
+    <h2>Исходный многоугольник</h2>
+
+    <p>
+        Введите координаты вершин через запятую.
+        Каждую вершину указывайте с новой строки.
+    </p>
+
+    <textarea id="polygonInput" rows="7">100, 160
+390, 160
+390, 240
+300, 240
+300, 390
+100, 390</textarea>
+
+    <button id="applyPolygon">Построить многоугольник</button>
+
+    <h2>Параметры окна отсечения</h2>
+
+    <label>
+        Левая граница (xmin):
+        <input type="number" id="xminInput" value="180">
+    </label>
+
+    <label>
+        Правая граница (xmax):
+        <input type="number" id="xmaxInput" value="620">
+    </label>
+
+    <label>
+        Верхняя граница (ymin):
+        <input type="number" id="yminInput" value="120">
+    </label>
+
+    <label>
+        Нижняя граница (ymax):
+        <input type="number" id="ymaxInput" value="430">
+    </label>
+
+    <button id="applyRect">Применить координаты</button>
+
+    <h2>Тестирование алгоритма</h2>
+
+    <select id="testSelect">
+        <option value="">Выберите тест</option>
+        <option value="inside">Многоугольник полностью внутри</option>
+        <option value="outside">Многоугольник полностью снаружи</option>
+        <option value="one">Пересечение одной границы</option>
+        <option value="two">Пересечение двух границ</option>
+        <option value="four">Пересечение четырёх границ</option>
+        <option value="vertex">Вершина лежит на границе</option>
+        <option value="edge">Ребро идет вдоль границы</option>
+        <option value="concave">Невыпуклый многоугольник</option>
+        <option value="empty">Результат после отсчения пуст</option>
+    </select>
+
+    <button id="applyTest">Запустить тест</button>
+
+    <h2>Визуализация</h2>
+
+    <p id="info"></p>
+
+    <p id="status"></p>
+
+    <canvas id="canvas" width="800" height="550"></canvas>
+
+    <h2>Этап отсечения</h2>
+
+    <select id="stageSelect"></select>
+
+    <p id="stageBadge"></p>
+
+    <h2>Координаты вершин</h2>
+
+    <p id="verticesCount"></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Этап</th>
+                <th>Число вершин</th>
+                <th>Координаты</th>
+            </tr>
+        </thead>
+
+        <tbody id="verticesTable"></tbody>
+    </table>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
