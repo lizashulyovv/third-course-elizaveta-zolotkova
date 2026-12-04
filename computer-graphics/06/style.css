@@ -1,0 +1,39 @@
+body {
+    margin: 15px;
+}
+
+h2 {
+    margin-top: 20px;
+}
+
+textarea {
+    display: block;
+    width: 250px;
+    height: 110px;
+    margin-bottom: 10px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+button {
+    margin: 5px 0;
+}
+
+canvas {
+    display: block;
+    margin-top: 10px;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th,
+td {
+    border: 1px solid black;
+    padding: 5px;
+}
