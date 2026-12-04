@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Отсечение отрезков алгоритмом Коэна–Сазерленда</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Отсечение отрезков</h1>
+
+    <h2>Окно отсечения</h2>
+
+    <label for="xmin">X min:</label>
+    <input type="number" id="xmin" value="100">
+
+    <label for="xmax">X max:</label>
+    <input type="number" id="xmax" value="400">
+
+    <label for="ymin">Y min:</label>
+    <input type="number" id="ymin" value="100">
+
+    <label for="ymax">Y max:</label>
+    <input type="number" id="ymax" value="300">
+
+    <h2>Исходный отрезок</h2>
+
+    <label for="x1">X1:</label>
+    <input type="number" id="x1" value="50">
+
+    <label for="y1">Y1:</label>
+    <input type="number" id="y1" value="150">
+
+    <label for="x2">X2:</label>
+    <input type="number" id="x2" value="450">
+
+    <label for="y2">Y2:</label>
+    <input type="number" id="y2" value="350">
+
+    <h2>Коды областей</h2>
+
+    <p id="codes">A: 0000 B: 0000</p>
+
+    <button id="clipButton">Отсечь отрезок</button>
+
+    <h2>Результат</h2>
+
+    <canvas id="canvas" width="600" height="400"></canvas>
+
+    <h2>Таблица итераций</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Шаг</th>
+                <th>Точка A</th>
+                <th>Код A</th>
+                <th>Точка B</th>
+                <th>Код B</th>
+                <th>Действие</th>
+            </tr>
+        </thead>
+        <tbody id="iterations"></tbody>
+    </table>
+
+    <h2>Проверочные тесты</h2>
+
+    <button id="testsButton">Запустить тесты</button>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Тест</th>
+                <th>Результат</th>
+            </tr>
+        </thead>
+        <tbody id="tests"></tbody>
+    </table>
+
+    <h2>Ломаная</h2>
+
+    <button id="polylineButton">Построить ломаную</button>
+
+    <p id="polylineInfo"></p>
+
+    <h2>Случайные отрезки</h2>
+
+    <label for="randomCount">Количество отрезков:</label>
+    <input type="number" id="randomCount" value="10">
+
+    <button id="randomButton">Сгенерировать отрезки</button>
+
+    <p id="randomResults"></p>
+
+    <script src="app.js"></script>
+</body>
+</html>
