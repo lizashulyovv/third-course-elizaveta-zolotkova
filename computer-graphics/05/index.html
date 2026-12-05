@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практическая работа №5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Заполнение областей и многоугольников</h1>
+
+        <section class="workspace">
+            <canvas id="canvas" width="800" height="600"></canvas>
+        </section>
+
+        <section class="controls">
+            <label for="stepSlider">Шаг заливки:</label>
+
+            <input
+                type="range"
+                id="stepSlider"
+                min="0"
+                max="0"
+                value="0"
+            >
+
+            <span id="stepValue">0</span>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
