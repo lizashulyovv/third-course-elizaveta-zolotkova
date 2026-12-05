@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа №10</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Лабораторная работа №10</h1>
+    <h2>Освещение 3D-модели: Flat и Gouraud Shading</h2>
+
+    <main>
+        <section>
+            <h3>Модель</h3>
+            <label for="modelSelect">Фигура:</label>
+            <select id="modelSelect">
+                <option value="cube">Куб</option>
+                <option value="box">Прямоугольный параллелепипед</option>
+            </select>
+        </section>
+
+        <section>
+            <h3>Параметры модели</h3>
+            <label for="angleX">Поворот вокруг X:</label>
+            <input id="angleX" type="range" min="0" max="360" value="30" step="1">
+            <span id="angleXValue">30°</span>
+
+            <label for="angleY">Поворот вокруг Y:</label>
+            <input id="angleY" type="range" min="0" max="360" value="45" step="1">
+            <span id="angleYValue">45°</span>
+
+            <label for="angleZ">Поворот вокруг Z:</label>
+            <input id="angleZ" type="range" min="0" max="360" value="0" step="1">
+            <span id="angleZValue">0°</span>
+
+            <label for="scale">Масштаб:</label>
+            <input id="scale" type="range" min="30" max="180" value="100" step="5">
+            <span id="scaleValue">100%</span>
+
+            <label for="dist">Расстояние от камеры:</label>
+            <input id="dist" type="range" min="2" max="12" value="5" step="0.1">
+            <span id="distValue">5.0</span>
+
+            <label for="focal">Фокусное расстояние:</label>
+            <input id="focal" type="range" min="100" max="600" value="300" step="10">
+            <span id="focalValue">300</span>
+        </section>
+
+        <section>
+            <h3>Настройки отображения</h3>
+            <label><input id="projOrtho" type="radio" name="proj" value="ortho"> Ортографическая проекция</label>
+            <label><input id="projPersp" type="radio" name="proj" value="persp" checked> Перспективная проекция</label>
+            <label><input id="wireframe" type="checkbox"> Каркасный режим</label>
+            <label><input id="culling" type="checkbox"> Отсечение обратных граней</label>
+        </section>
+
+        <section>
+            <h3>Цвета граней</h3>
+            <label for="colorA">Первый цвет:</label>
+            <input id="colorA" type="color" value="#4d91d8">
+            <label for="colorB">Второй цвет:</label>
+            <input id="colorB" type="color" value="#e5a34b">
+        </section>
+
+        <section>
+            <h3>Освещение</h3>
+            <label for="shadingMode">Закраска:</label>
+            <select id="shadingMode"><option value="flat">Flat Shading</option><option value="gouraud">Gouraud Shading</option></select>
+            <label for="normalMode">Нормали:</label>
+            <select id="normalMode"><option value="hard">Жёсткие</option><option value="smooth">Сглаженные</option></select>
+            <label for="ambient">Ambient:</label>
+            <input id="ambient" type="range" min="0" max="1" value="0.15" step="0.05"><span id="ambientValue">0.15</span>
+            <label for="strength">Strength:</label>
+            <input id="strength" type="range" min="0" max="1" value="0.85" step="0.05"><span id="strengthValue">0.85</span>
+            <label for="lightX">Направление света X:</label>
+            <input id="lightX" type="range" min="-1" max="1" value="-0.5" step="0.1"><span id="lightXValue">-0.50</span>
+            <label for="lightY">Направление света Y:</label>
+            <input id="lightY" type="range" min="-1" max="1" value="0.8" step="0.1"><span id="lightYValue">0.80</span>
+            <label for="lightZ">Направление света Z:</label>
+            <input id="lightZ" type="range" min="-1" max="1" value="-0.6" step="0.1"><span id="lightZValue">-0.60</span>
+        </section>
+        <section>
+            <h3>Параметры освещения грани</h3>
+            <pre id="lightingInfo">Информация появится после построения модели.</pre>
+        </section>
+        <section>
+            <h3>Управление</h3>
+            <button id="run">Применить</button>
+            <button id="play">Запустить вращение</button>
+            <button id="reset">Сбросить</button>
+        </section>
+
+        <section>
+            <h3>Изображение модели</h3>
+            <canvas id="canvas" width="900" height="600">
+                Ваш браузер не поддерживает Canvas.
+            </canvas>
+        </section>
+
+        <section>
+            <h3>Диагностика</h3>
+            <pre id="stats">Модель готова к отображению.</pre>
+        </section>
+        <section id="testSection">
+            <h3>Результаты тестирования</h3>
+            <button id="runTests">Запустить проверки</button>
+            <p id="testSummary">Проверки ещё не запускались.</p>
+            <table id="testResults">
+                <thead>
+                    <tr><th>№</th><th>Название проверки</th><th>Результат</th></tr>
+                </thead>
+                <tbody><tr><td colspan="3">Нажмите «Запустить проверки».</td></tr></tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
