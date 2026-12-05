@@ -1,0 +1,110 @@
+body {
+    margin: 20px;
+    color: #000;
+    background: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+main {
+    max-width: 1000px;
+}
+
+h1 {
+    margin-bottom: 8px;
+    font-size: 22px;
+    font-weight: normal;
+}
+
+h2, h3 {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+section {
+    margin: 12px 0;
+    padding: 10px;
+    border: 1px solid #999;
+}
+
+label {
+    display: inline-block;
+    margin: 5px 12px 5px 0;
+}
+
+input[type="range"] {
+    display: block;
+    width: 220px;
+    max-width: 100%;
+    margin-top: 5px;
+}
+
+input[type="color"] {
+    width: 42px;
+    height: 24px;
+    vertical-align: middle;
+}
+
+button, select {
+    padding: 5px 8px;
+    margin: 4px 5px 4px 0;
+    color: #000;
+    background: #eee;
+    border: 1px solid #999;
+}
+
+button {
+    cursor: pointer;
+}
+
+canvas {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #999;
+}
+
+pre {
+    font-size: 13px;
+    line-height: 1.4;
+    white-space: pre-wrap;
+}
+
+@media (max-width: 650px) {
+    body {
+        margin: 10px;
+    }
+}
+
+#testResults {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+#testResults th,
+#testResults td {
+    padding: 8px;
+    border: 1px solid #999;
+    text-align: left;
+}
+
+#testResults th {
+    background: #eee;
+    font-weight: normal;
+}
+
+.test-passed {
+    color: #18733b;
+    font-weight: bold;
+}
+
+.test-failed {
+    color: #b3261e;
+    font-weight: bold;
+}
+
+#testSummary {
+    margin: 10px 0;
+    font-weight: bold;
+}
