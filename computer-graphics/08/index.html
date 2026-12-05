@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторная работа №8 — 3D-графика</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Основы 3D-графики</h1>
+
+    <section class="workspace">
+      <canvas id="canvas" width="600" height="420"></canvas>
+
+      <div class="controls">
+        <label>
+          Модель
+          <select id="model">
+            <option value="cube">Куб</option>
+            <option value="box">Прямоугольный параллелепипед</option>
+          </select>
+        </label>
+
+        <label>
+          Проекция
+          <select id="projection">
+            <option value="perspective">Перспективная</option>
+            <option value="ortho">Ортографическая</option>
+          </select>
+        </label>
+
+        <label>Угол X: <output id="angleXValue">0°</output>
+          <input id="angleX" type="range" min="-360" max="360" value="0">
+        </label>
+        <label>Угол Y: <output id="angleYValue">0°</output>
+          <input id="angleY" type="range" min="-360" max="360" value="0">
+        </label>
+        <label>Угол Z: <output id="angleZValue">0°</output>
+          <input id="angleZ" type="range" min="-360" max="360" value="0">
+        </label>
+        <label>Масштаб: <output id="scaleValue">1.0</output>
+          <input id="scale" type="range" min="0.5" max="2" step="0.1" value="1">
+        </label>
+        <label>Расстояние от камеры: <output id="distanceValue">5.0</output>
+          <input id="distance" type="range" min="0.5" max="10" step="0.1" value="5">
+        </label>
+        <label>Фокусное расстояние f: <output id="focalValue">200</output>
+          <input id="focal" type="range" min="80" max="400" step="10" value="200">
+        </label>
+
+        <div class="buttons">
+          <button id="reset">Сброс</button>
+          <button id="play">Запуск</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="data">
+      <h2>Координаты вершины 0</h2>
+      <table>
+        <thead>
+          <tr><th>До преобразования</th><th>После матрицы модели</th><th>После проекции</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td id="localPoint"></td>
+            <td id="worldPoint"></td>
+            <td id="screenPoint"></td>
+          </tr>
+        </tbody>
+      </table>
+      <h2>Матрица модели 4×4</h2>
+      <pre id="matrix"></pre>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

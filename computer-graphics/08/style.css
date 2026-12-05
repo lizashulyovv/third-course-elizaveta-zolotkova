@@ -1,0 +1,106 @@
+body {
+  margin: 20px;
+  color: #000;
+  background: #fff;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 5px;
+  font-size: 22px;
+  font-weight: normal;
+}
+
+h2 {
+  margin: 20px 0 10px;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.workspace {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+
+canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #999;
+}
+
+.controls {
+  width: 240px;
+}
+
+.controls label {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.controls select,
+.controls input {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+}
+
+output {
+  float: right;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+button {
+  padding: 6px 12px;
+  background: #eee;
+  border: 1px solid #999;
+  color: #000;
+  cursor: pointer;
+}
+
+.data {
+  margin-top: 24px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+th,
+td {
+  padding: 7px;
+  border: 1px solid #999;
+  text-align: left;
+  font-weight: normal;
+}
+
+pre {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+@media (max-width: 650px) {
+  body {
+    margin: 12px;
+  }
+
+  .controls {
+    width: 100%;
+  }
+}
